@@ -8,27 +8,60 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <div class="container">
+
         <h1>Student Management System</h1>
+
         <!-- ONE FORM FOR ADD AND UPDATE -->
         <div class="form-container">
+
             <h2 id="formTitle">Add Student</h2>
+
             <input type="text" id="studentName"
                 placeholder="Student Name">
+
             <input type="number" id="studentAge"
                 placeholder="Student Age">
+
             <select id="studentGender">
                 <option value="">Select Gender</option>
                 <option value="Male">Male</option>
                 <option value="Female">Female</option>
             </select>
+
+            <!-- Class -->
+            <select id="studentClass">
+                <option value="">Select Class</option>
+                <option value="Class A">Class A</option>
+                <option value="Class B">Class B</option>
+                <option value="Class C">Class C</option>
+                <option value="Class D">Class D</option>
+            </select>
+
+            <!-- Study Time -->
+            <select id="studentTime">
+                <option value="">Select Study Time</option>
+                <option value="Morning">Morning</option>
+                <option value="Afternoon">Afternoon</option>
+                <option value="Evening">Evening</option>
+            </select>
+
+            <!-- Phone Number -->
+            <input type="tel" id="studentPhone"
+                placeholder="Phone Number">
+
             <button id="submitBtn" onclick="saveStudent()">
                 Add Student
             </button>
+
         </div>
+
         <!-- ONE STUDENT TABLE -->
         <div class="table-container">
+
             <h2>Student List</h2>
+
             <table>
                 <thead>
                     <tr>
@@ -36,13 +69,21 @@
                         <th>Student Name</th>
                         <th>Age</th>
                         <th>Gender</th>
+                        <th>Class</th>
+                        <th>Study Time</th>
+                        <th>Phone Number</th>
                         <th>Action</th>
                     </tr>
                 </thead>
+
                 <tbody id="studentTable"></tbody>
             </table>
+
         </div>
+
     </div>
+
     <script src="script.js"></script>
+
 </body>
 </html>

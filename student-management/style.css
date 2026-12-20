@@ -1,4 +1,5 @@
 
+/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -6,112 +7,170 @@
     font-family: Arial, sans-serif;
 }
 
+/* BODY */
 body {
-    background: #eaeff6;
+    background: #f1f5f9;
     padding: 30px;
+    color: #1e293b;
 }
 
+/* MAIN CONTAINER */
 .container {
-    max-width: 1100px;
+    max-width: 1200px;
     margin: auto;
 }
 
+/* MAIN TITLE */
 h1 {
     text-align: center;
-    color: #ffffff;
+    color: white;
     margin-bottom: 30px;
-    background-color: #008a1e;
-    padding: 15px;
-    border-radius: 15px;
+    background: #173b67;
+    padding: 22px;
+    border-radius: 12px;
+    font-size: 28px;
+    border-bottom: 5px solid #198754;
 }
 
+/* SECTION TITLES */
 h2 {
     color: #173b67;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
+    font-size: 21px;
 }
 
+/* FORM AND TABLE CARDS */
 .form-container,
 .table-container {
     background: white;
-    padding: 25px;
-    border: 1px solid #b9c9df;
-    border-radius: 6px;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
     margin-bottom: 25px;
-    border-radius: 20px;
-    
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
 }
 
+/* INPUTS AND SELECT */
 input,
 select {
     width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid #02408b;
-    border-radius: 4px;
+    padding: 13px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
     font-size: 15px;
+    background: #ffffff;
+    outline: none;
+    transition: 0.2s;
 }
 
+/* INPUT FOCUS */
+input:focus,
+select:focus {
+    border-color: #173b67;
+    box-shadow: 0 0 0 3px rgba(23, 59, 103, 0.1);
+}
+
+/* BUTTON GENERAL */
 button {
-    padding: 11px 20px;
+    padding: 12px 20px;
     border: none;
-    border-radius: 4px;
+    border-radius: 7px;
     color: white;
     cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
 }
 
+/* ADD / UPDATE BUTTON */
 #submitBtn {
-    background: #008a1e;
+    background: #198754;
+    width: 100%;
 }
 
 #submitBtn:hover {
-    background: #436f9b;
+    background: #146c43;
 }
 
+/* TABLE */
 table {
     width: 100%;
     border-collapse: collapse;
+    min-width: 750px;
 }
 
+/* TABLE CELLS */
 th,
 td {
-    border: 1px solid #dce3ec;
-    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px;
     text-align: left;
+    font-size: 14px;
 }
 
+/* TABLE HEADER */
 th {
-    background: #e5edf7;
-    color: #021327;
+    background: #eaf1f8;
+    color: #173b67;
+    font-weight: bold;
+    white-space: nowrap;
 }
 
+/* TABLE ROW */
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* EDIT BUTTON */
 .edit-btn {
     background: #198754;
     margin-right: 5px;
 }
 
+/* DELETE BUTTON */
 .delete-btn {
     background: #dc3545;
 }
 
+/* BUTTON HOVER */
 button:hover {
     opacity: 0.85;
+    transform: translateY(-1px);
 }
 
+/* TABLE SCROLL */
+.table-container {
+    overflow-x: auto;
+}
+
+/* RESPONSIVE */
 @media (max-width: 600px) {
+
     body {
         padding: 12px;
     }
 
+    h1 {
+        font-size: 21px;
+        padding: 18px;
+    }
+
     .form-container,
     .table-container {
-        padding: 15px;
+        padding: 17px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    input,
+    select {
+        font-size: 14px;
     }
 
     table {
-        min-width: 550px;
-    }
-
-    .table-container {
-        overflow-x: auto;
+        min-width: 750px;
     }
 }
