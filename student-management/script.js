@@ -15,7 +15,7 @@ let students = [
     },
    
 ];
-let nextId = 4;
+let nextId = 3;
 let editId = null;
 // DISPLAY STUDENTS IN TABLE
 function displayStudents() {
